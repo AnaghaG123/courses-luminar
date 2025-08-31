@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LUMINAR COURSES PAGE</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+      }
+      .row li{
+        display: inline;
+        padding-right: 5px;
+      }
+      body {
+        background-color: rgba(153, 160, 178, 0.192);
+      }
+      #nav {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+      }
+
+      .box {
+        width: 300px;
+        height: 25px;
+      }
+      #nav li {
+        display: inline;
+        margin-right: 30px;
+        color: rgb(66, 64, 64);
+        font-weight: 600;
+        position: relative;
+      }
+      .badge-pointer {
+        position: absolute;
+        top: -25px;
+        left: 40%;
+        background-color: purple;
+        color: white;
+        padding: 2px 8px;
+        border-radius: 3px;
+        margin-top: -5px;
+      }
+      .badge-pointer::after {
+        content: "";
+        position: absolute;
+        top: 100%;
+        right: 50%;
+        width: 0;
+        height: 0;
+        border-left: 6px solid transparent;
+        border-right: 6px solid transparent;
+        border-top: 6px solid purple;
+      }
+      .card{
+        height: 100%;
+        border-radius: 10px;
+      }
+       .card img {
+        height: 220px;
+      }
+      .row h5:hover{
+        text-decoration: underline;
+       
+      }
+      .title h5:hover{
+        transition: 2s;
+        bottom: 0;
+        left: 0;
+        right: 0;
+      }
+      .badge {
+        position: absolute;
+        top: 195px;
+        background: #d400a6;
+        color: white;
+        padding: 5px 15px;
+        border-radius: 0 10px 0 0;
+        font-size: 14px;
+        font-weight: bold;
+        overflow: hidden;
+      }
+
+      .badge::after {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: -50%;
+        width: 100%;
+        height: 100%;
+        background: linear-gradient(120deg, transparent, rgba(255,255,255,0.5), transparent);
+        transform: skewX(-10deg);
+        animation: lightning 1.7s infinite;
+      }
+
+      @keyframes lightning {
+  
+        0% {
+          left: -15%;
+          width: 50%;
+        }
+  
+        100% {
+          left: 100%;  
+          width: 50%;  
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <h5 class="pt-5" style="font-size: 15px; color: purple">
+        <p
+          class="box"
+          style="
+            background-color: rgba(75, 75, 154, 0.116);
+            padding-left: 20px;
+            padding-top: 3px;
+          "
+        >
+          10+ Unique Online & Offline Courses
+        </p>
+      </h5>
+      <div id="nav">
+        <h1 style="font-weight: 700">
+          Our <span style="color: purple">Featured</span> Courses
+        </h1>
+        <ul  class="d-none d-md-flex" style="list-style: none;gap:10px;">
+          <li style="color: purple; position: relative"><button class="border border-0"><span class="badge-pointer">New</span>All Courses</button>            
+          </li>
+          <li><button class="border border-0">New One</button></li>
+          <li><button class="border border-0">Recommended</button></li>
+          <li><button class="border border-0">Most Placed</button></li>
+        </ul>
+        <div class="dropdown d-md-none">
+          <button class="btn btn-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+              Menu
+          </button>
+
+        <ul class="dropdown-menu">
+          <li><button class="dropdown-item position-relative">New One</button></li>
+          <li><button class="dropdown-item">Recommended</button></li>
+          <li><button class="dropdown-item">Most Placed</button></li>
+        </ul>
+      </div>
+      </div>
+      <div class="container">
+        <div class="row g-4 mt-4">
+            <div class="col-12 col-sm-6 col-md-4 col-lg-4">
+              <div class="card">
+                <span class="badge">Recommended</span>
+                  <img  class="light img-fluid  border rounded" src="https://d3eqn3hw2x95rk.cloudfront.net/course_image/mearn.jpg" alt="">
+                    <div class="card-body">
+                      <h6>
+                        <ul style="list-style: none;color:rgb(65, 72, 72);">
+                          <li class="title"><i class="far fa-file-alt "></i>9 Modules</li>
+                          <li><i class="far fa-clock"></i>5 Months</li></ul></h6>
+                            <h5 class="title" style="padding-left: 35px;padding-right: 50px;"> MEA(R)N Stack Web   Development Expert</h5> <span style="padding-left: 30px;">⭐⭐⭐⭐⭐ (4.98)</span><h6 class="mt-3" style="padding-left: 30px; font-size: 15px;">🏆 100% Placement assistance 🏆</h6>
+                              <p style="font-size: 14px; font-weight: 800;" class="pt-5 text-center text-secondary">See More...</p>
+                    </div>
+                  </div>
+            </div>
+            <div class="col-12 col-sm-6 col-md-4 col-lg-4">
+              <div class="card">
+                <span class="badge bg-primary">New One</span>
+                  <img  class="light img-fluid  border rounded" src="https://d3eqn3hw2x95rk.cloudfront.net/course_image/robotic.jpeg" alt="">
+                    <div class="card-body">
+                      <h6>
+                        <ul style="list-style: none; color:rgb(65, 72, 72);">
+                          <li><i class="far fa-file-alt"></i>7 Modules</li>
+                          <li><i class="far fa-clock"></i>6 Months</li>
+                        </ul>
+                      </h6>
+                      <h5 class="title" style="padding-left: 35px;">Robotics with AI & IoT Training</h5>
+                      <span style="padding-left: 30px;">⭐⭐⭐⭐⭐ (4.98)</span>
+                      <h6 class="mt-3" style="padding-left: 30px; font-size: 15px;">🏆 100% Placement assistance 🏆
+                      </h6>
+                      <p style="font-size: 14px; font-weight: 800; padding-top:75px;" class="text-center text-secondary">See More...
+
+                      </p>
+                    </div>
+                  </div>
+                </div>
+            <div class="col-12 col-sm-6 col-md-4 col-lg-4">
+              <div class="card">
+                <span class="badge">Recommended</span>
+                  <img  class="light img-fluid border rounded" src="https://d3eqn3hw2x95rk.cloudfront.net/course_image/1704974672404.jpeg" alt="">
+                    <div class="card-body">
+                      <h6>
+                        <ul style="list-style: none; color:rgb(65, 72, 72);">
+                          <li><i class="far fa-file-alt"></i>11 Modules</li>
+                          <li><i class="far fa-clock"></i>5 Months</li>
+                        </ul>
+                      </h6>
+                      <h5 class="title" style="padding-left: 35px;">Software Testing Training (AI Powered) - Manual & <br>Automation</h5>
+                      <span style="padding-left: 30px;">⭐⭐⭐⭐⭐ (4.88)</span>
+                      <h6 class="mt-3" style="padding-left: 30px;font-size: 15px;">🏆 100% Placement assistance 🏆</h6>
+                      <p style="font-size: 14px; font-weight: 800;padding-top: 29px;" class="text-center text-secondary">See More...
+
+                      </p>
+                    </div>
+                </div>
+              </div>
+            <div class="col-12 col-sm-6 col-md-4 col-lg-4">
+              <div class="card">
+                <span class="badge " style="background-color: rgb(72, 217, 56);">Most Placed</span>
+                  <img  class="light img-fluid  border rounded" src="https://d3eqn3hw2x95rk.cloudfront.net/course_image/django-course-thumbnail.jpg" alt="">
+                    <div class="card-body">
+                      <h6>
+                        <ul style="list-style: none; color:rgb(65, 72, 72);">
+                          <li><i class="far fa-file-alt"></i>5 Modules</li>
+                          <li><i class="far fa-clock"></i>6.5 Months</li>
+                        </ul>
+                      </h6>
+                      <h5 class="title" style="padding-left: 35px;">Python Django - React - Full <br> Stack Web Development Expert</h5>
+                      <span style="padding-left: 30px;">⭐⭐⭐⭐⭐ (4.67)</span>
+                      <h6 class="mt-3" style="padding-left: 30px;font-size: 15px;">🏆 100% Placement assistance 🏆</h6>
+                      <p style="font-size: 14px; font-weight: 800;" class="pt-5 text-center text-secondary">See More...
+
+                      </p>
+                    </div>
+                </div>
+              </div>
+            <div class="col-12 col-sm-6 col-md-4 col-lg-4">
+              <div class="card">
+                <span class="badge">Recommended</span>
+                  <img  class="light img-fluid  border rounded" src="https://d3eqn3hw2x95rk.cloudfront.net/course_image/ds_cjuFo7i.jpeg" alt="">
+                    <div class="card-body">
+                      <h6>  
+                        <ul style="list-style: none; color:rgb(65, 72, 72);">
+                          <li><i class="far fa-file-alt"></i>10 Modules</li>
+                          <li><i class="far fa-clock"></i>7 Months</li>
+                        </ul>
+                      </h6>
+                      <h5 class="title" style="padding-left: 35px;">PYTHON DATA SCIENCE - ML - <br>  AI - & Power BI</h5>
+                      <span style="padding-left: 30px;">⭐⭐⭐⭐⭐ (4.95)</span>
+                      <h6 class="mt-3" style="padding-left: 30px;font-size: 15px;">🏆 100% Placement assistance 🏆</h6>
+                      <p style="font-size: 14px; font-weight: 800;" class="pt-5 text-center text-secondary">See More...
+
+                      </p>
+                    </div>
+                </div>
+              </div>
+            <div class="col-12 col-sm-6 col-md-4 col-lg-4">
+              <div class="card">
+                <span class="badge" style="background-color: rgb(72, 217, 56);">Most Placed</span>
+                  <img  class="light img-fluid  border rounded" src="https://d3eqn3hw2x95rk.cloudfront.net/course_image/spring_M2WFgIG.jpg" alt="">
+                    <div class="card-body">
+                      <h6>
+                        <ul style="list-style: none; color:rgb(65, 72, 72);">
+                          <li><i class="far fa-file-alt"></i>8 Modules</li>
+                          <li><i class="far fa-clock"></i>4 Months</li>
+                        </ul>
+                      </h6>
+                      <h5 class="title" style="padding-left: 35px;">Java Spring Full Stack  <br> Development</h5>
+                      <span style="padding-left: 30px;">⭐⭐⭐⭐⭐ (4.76)</span>
+                      <h6 class="mt-3" style="padding-left: 30px;font-size: 15px;">🏆 100% Placement assistance 🏆</h6>
+                      <p style="font-size: 14px; font-weight: 800;" class="pt-5 text-center text-secondary">See More...
+
+                      </p>
+                    </div>
+              </div>
+            </div>
+            <div class="col-12 col-sm-6 col-md-4 col-lg-4">
+              <div class="card">
+                <span class="badge" style="background-color: rgb(72, 217, 56);;">Most Placed</span>
+                  <img  class="light img-fluid  border rounded" src="https://d3eqn3hw2x95rk.cloudfront.net/course_image/asp.net.jpg" alt="">
+                    <div class="card-body">
+                      <h6>
+                        <ul style="list-style: none; color:rgb(65, 72, 72);">
+                          <li><i class="far fa-file-alt"></i>9 Modules</li>
+                          <li><i class="far fa-clock"></i>5 Months</li>
+                        </ul>
+                      </h6>
+                      <h5 class="title" style="padding-left: 35px;">Asp.net MVC with Angular - Full Stack</h5>
+                      <span style="padding-left: 30px;">⭐⭐⭐⭐⭐ (4.78)</span>
+                      <h6 class="mt-3" style="padding-left: 30px;font-size: 15px;">🏆 100% Placement assistance 🏆</h6>
+                      <p style="font-size: 14px; font-weight: 800;" class="pt-5 text-center text-secondary">See More...
+
+                      </p>
+                    </div>
+              </div>
+            </div>
+            <div class="col-12 col-sm-6 col-md-4 col-lg-4">
+              <div class="card">
+                <span class="badge bg-primary">New One</span>
+                  <img  class="light img-fluid  border rounded" src="https://d3eqn3hw2x95rk.cloudfront.net/course_image/data_analysis_Khz1Nw4.jpg" alt="">
+                    <div class="card-body">
+                      <h6>
+                        <ul style="list-style: none; color:rgb(65, 72, 72);">
+                          <li><i class="far fa-file-alt"></i>4 Modules</li>
+                          <li><i class="far fa-clock"></i>4 Months</li>
+                        </ul>
+                      </h6>
+                      <h5 class="title" style="padding-left: 35px;">Python Data Analytics with  <br> Power BI</h5>
+                      <span style="padding-left: 30px;">⭐⭐⭐⭐⭐ (4.98)</span>
+                      <h6 class="mt-3" style="padding-left: 30px;font-size: 15px;">🏆 100% Placement assistance 🏆</h6>
+                      <p style="font-size: 14px; font-weight: 800;" class="pt-5 text-center text-secondary">See More...
+
+                      </p>
+                    </div>
+                  </div>
+            </div>
+            <div class="col-12 col-sm-6 col-md-4 col-lg-4">
+              <div class="card">
+                <span class="badge">Recommended</span>
+                  <img  class="light img-fluid  border rounded" src="https://d3eqn3hw2x95rk.cloudfront.net/course_image/flutter.webp" alt="">
+                    <div class="card-body">
+                      <h6>  <ul style="list-style: none; color:rgb(65, 72, 72);">
+                        <li><i class="far fa-file-alt"></i>4 Modules</li>
+                        <li><i class="far fa-clock"></i>5 Months</li>
+                      </ul>
+                    </h6>
+                    <h5 class="title" style="padding-left: 35px;">Best Flutter Training In Kochi (Cochin) & Calicut (Kozhikode)</h5>
+                    <span style="padding-left: 30px;">⭐⭐⭐⭐⭐ (4.9)</span>
+                    <h6 class="mt-3" style="padding-left: 30px;font-size: 15px;">🏆 100% Placement assistance 🏆</h6>
+                    <p style="font-size: 14px; font-weight: 800;" class="pt-5 text-center text-secondary">See More...
+
+                    </p>
+                   </div>
+              </div>
+            </div>
+        </div>
+      </div>
+
+  </body>
+</html>
